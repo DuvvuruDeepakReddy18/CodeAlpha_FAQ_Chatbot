@@ -1,0 +1,25 @@
+{
+  "topic": "CodeAlpha AI Internship",
+  "faqs": [
+    {
+      "question": "What tasks do I need to complete for the AI internship?",
+      "answer": "Complete at least two or three AI tasks from the assignment list and submit the source code through the official CodeAlpha submission form."
+    },
+    {
+      "question": "Where should I upload my CodeAlpha project?",
+      "answer": "Upload the complete source code to GitHub in a repository named CodeAlpha_ProjectName, for example CodeAlpha_AI_Tasks."
+    },
+    {
+      "question": "Do I need to post a video explanation?",
+      "answer": "Yes. The instructions ask interns to post a video explanation on LinkedIn with the GitHub repository link and tag CodeAlpha."
+    },
+    {
+      "question": "What happens if I submit only one task?",
+      "answer": "Submitting only one task is considered incomplete and may make you ineligible for the internship certificate."
+    },
+    {
+      "question": "Which technologies are used in this project?",
+      "answer": "This project uses Python, NLP similarity matching, a Markov music model, MIDI generation, and a centroid tracker with optional OpenCV or YOLO video processing."
+    }
+  ]
+}
