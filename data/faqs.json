@@ -6,12 +6,12 @@
       "answer": "Complete the assigned AI tasks and submit the source code through the official submission form."
     },
     {
-      "question": "Where should I upload my CodeAlpha project?",
+      "question": "Where should I upload my project?",
       "answer": "Upload the complete source code to GitHub in a clear repository name that describes the project."
     },
     {
       "question": "Do I need to post a video explanation?",
-      "answer": "Yes. The instructions ask interns to post a video explanation on LinkedIn with the GitHub repository link and tag CodeAlpha."
+      "answer": "Yes. The instructions ask interns to post a video explanation with the GitHub repository link."
     },
     {
       "question": "What happens if I submit only one task?",
