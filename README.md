@@ -1,6 +1,6 @@
-# CodeAlpha_FAQ_Chatbot
+# FAQ Chatbot
 
-FAQ Chatbot for the CodeAlpha Artificial Intelligence internship.
+Standalone FAQ chatbot project using simple NLP similarity matching.
 
 ## Features
 
@@ -34,7 +34,7 @@ streamlit run apps/faq_chatbot_app.py
 
 ## Files
 
-- `codealpha_ai/faq_chatbot.py` - NLP preprocessing and FAQ matching
+- `faq_chatbot/faq_chatbot.py` - NLP preprocessing and FAQ matching
 - `data/faqs.json` - sample FAQ dataset
 - `apps/faq_chatbot_app.py` - Streamlit interface
 - `tests/test_faq_chatbot.py` - automated tests

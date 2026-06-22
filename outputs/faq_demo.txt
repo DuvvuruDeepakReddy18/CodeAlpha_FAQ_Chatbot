@@ -1,2 +1,2 @@
 Question: Where do I upload my project code?
-Answer: Upload the complete source code to GitHub in a repository named CodeAlpha_ProjectName, for example CodeAlpha_AI_Tasks.
+Answer: Upload the complete source code to GitHub in a clear repository name that describes the project.

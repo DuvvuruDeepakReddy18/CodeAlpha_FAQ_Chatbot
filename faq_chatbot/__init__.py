@@ -1,4 +1,4 @@
-"""CodeAlpha FAQ chatbot task package."""
+"""FAQ chatbot task package."""
 
 from .faq_chatbot import FAQChatbot, FAQEntry, ChatbotResponse
 

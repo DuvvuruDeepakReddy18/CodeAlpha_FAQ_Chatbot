@@ -1,6 +1,6 @@
 from pathlib import Path
 
-from codealpha_ai.faq_chatbot import FAQChatbot
+from faq_chatbot.faq_chatbot import FAQChatbot
 
 
 def main() -> None:

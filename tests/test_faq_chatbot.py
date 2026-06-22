@@ -1,6 +1,6 @@
 import unittest
 
-from codealpha_ai.faq_chatbot import FAQChatbot, FAQEntry
+from faq_chatbot.faq_chatbot import FAQChatbot, FAQEntry
 
 
 class FAQChatbotTests(unittest.TestCase):

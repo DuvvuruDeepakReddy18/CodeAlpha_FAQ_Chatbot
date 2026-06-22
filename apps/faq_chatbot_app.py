@@ -5,14 +5,14 @@ sys.path.append(str(Path(__file__).resolve().parents[1]))
 
 import streamlit as st
 
-from codealpha_ai.faq_chatbot import FAQChatbot
+from faq_chatbot.faq_chatbot import FAQChatbot
 
 
 ROOT = Path(__file__).resolve().parents[1]
 FAQ_PATH = ROOT / "data" / "faqs.json"
 
 
-st.set_page_config(page_title="CodeAlpha FAQ Chatbot", page_icon="AI", layout="centered")
+st.set_page_config(page_title="FAQ Chatbot", page_icon="AI", layout="centered")
 st.title("FAQ Chatbot")
 
 bot = FAQChatbot.from_json(FAQ_PATH)
